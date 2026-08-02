@@ -8,7 +8,7 @@
     F(CALM_MIND) \
     F(ROAR) \
     F(TOXIC) \
-    F(HAIL) \
+    F(SNOWSCAPE) \
     F(BULK_UP) \
     F(BULLET_SEED) \
     F(HIDDEN_POWER) \
@@ -33,7 +33,7 @@
     F(PSYCHIC) \
     F(SHADOW_BALL) \
     F(BRICK_BREAK) \
-    F(DOUBLE_TEAM) \
+    F(TRICK_ROOM) \
     F(REFLECT) \
     F(SHOCK_WAVE) \
     F(FLAMETHROWER) \
@@ -51,7 +51,42 @@
     F(STEEL_WING) \
     F(SKILL_SWAP) \
     F(SNATCH) \
-    F(OVERHEAT)
+    F(OVERHEAT) \
+	F(DAZZLING_GLEAM) \
+    F(SPIKES) \
+    F(TRIPLE_AXEL) \
+    F(FLIP_TURN) \
+    F(TEMPER_FLARE) \
+    F(VENOSHOCK) \
+    F(EXPANDING_FORCE) \
+    F(RISING_VOLTAGE) \
+    F(POLTERGEIST) \
+    F(SCORCHING_SANDS) \
+    F(MISTY_EXPLOSION) \
+    F(TERRAIN_PULSE) \
+    F(VOLT_SWITCH) \
+    F(HEAVY_SLAM) \
+    F(TRICK) \
+    F(SOLAR_BLADE) \
+    F(GRASSY_GLIDE) \
+    F(ELECTRIC_TERRAIN) \
+    F(GRASSY_TERRAIN) \
+    F(PSYCHIC_TERRAIN) \
+    F(MISTY_TERRAIN) \
+    F(CORROSIVE_GAS) \
+	F(SMART_STRIKE) \
+    F(U_TURN) \
+    F(FOUL_PLAY) \
+    F(X_SCISSOR) \
+    F(AURA_SPHERE) \
+    F(GRASS_KNOT) \
+    F(PARTING_SHOT) \
+    F(SCALD) \
+	F(GIGA_IMPACT) \
+	F(DUAL_WINGBEAT) \
+    F(SCALE_SHOT) \
+    F(FLASH_CANNON) \
+    F(BODY_PRESS) 
 
 #define FOREACH_HM(F) \
     F(CUT) \

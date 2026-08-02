@@ -2817,11 +2817,23 @@ void DisplayPartyMenuStdMessage(u32 stringId)
 
         if (stringId == PARTY_MSG_CHOOSE_MON)
         {
+			u8 enemyNextMonID = *(gBattleStruct->monToSwitchIntoId + B_SIDE_OPPONENT);
+            u16 species = GetMonData(&gEnemyParty[enemyNextMonID], MON_DATA_SPECIES);
             if (sPartyMenuInternal->chooseHalf)
                 stringId = PARTY_MSG_CHOOSE_MON_AND_CONFIRM;
             else if (!ShouldUseChooseMonText())
                 stringId = PARTY_MSG_CHOOSE_MON_OR_CANCEL;
-
+			
+			else if (gMain.inBattle){
+			   if (IsDoubleBattle() || IsMultiBattle() || species == SPECIES_NONE){
+				   stringId = PARTY_MSG_CHOOSE_MON_2;
+			   }
+				else 
+					if (stringId == PARTY_MSG_CHOOSE_MON)
+					   species = gBattleMons[B_SIDE_OPPONENT].species;
+					   StringCopy(gStringVar2, GetSpeciesName(species));
+           }
+		   
             if (gPartiesCount[B_TRAINER_PLAYER] == 0)
                 stringId = PARTY_MSG_NO_POKEMON;
         }

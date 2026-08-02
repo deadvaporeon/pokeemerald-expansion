@@ -46,5 +46,14 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 7,
+      "y": 7,
+      "elevation": 4,
+      "item": "ITEM_DIVE_BALL",
+      "flag": "FLAG_HIDDEN_ABANDONED_SHIP_ROOM_SERVICE"
+    }
+  ]
 }

@@ -1188,7 +1188,7 @@
 #define FLAG_HIDDEN_ITEM_SSANNE_EXTERIOR_LAVA_COOKIE                       (FLAG_HIDDEN_ITEMS_START + 190)
 
 // Unused hidden item flags
-#define FLAG_UNUSED_0x4A7               0x4A7 // Unused Flag
+#define FLAG_ROUTE_4_CHARCOAL           0x4A7 // Unused Flag
 #define FLAG_UNUSED_0x4A8               0x4A8 // Unused Flag
 #define FLAG_UNUSED_0x4A9               0x4A9 // Unused Flag
 #define FLAG_UNUSED_0x4AA               0x4AA // Unused Flag
@@ -2694,6 +2694,90 @@
 #define FLAG_TEMP_REGICE_PUZZLE_FAILED          FLAG_TEMP_3
 #define FLAG_TEMP_HIDE_FOLLOWER                 FLAG_TEMP_E
 #define FLAG_TEMP_HIDE_MIRAGE_ISLAND_BERRY_TREE FLAG_TEMP_11
+
+// Custom flags 
+#define FLAG_TMSolarBlade                                           0
+#define FLAG_TMBurning_Jealousy                                     0
+#define FLAG_TMTriple_Axel                                          0
+#define FLAG_TMPoltergeist                                          0
+#define FLAG_TMScald                                                0
+#define FLAG_TMU_Turn                                               0
+#define FLAG_TMAura_Sphere                                          0
+#define FLAG_TMXScissor                                             0
+#define FLAG_TMHeavySlam                                            0
+#define FLAG_TMParting_Shot                                         0
+#define FLAG_ITEM_SMOOTH_ROCK                                       0
+#define FLAG_ITEM_Magma_FLAME_ORB                                   0
+#define FLAG_UTILITY_UMBRELLA_DEWFORD                               0
+#define FLAG_HEAVY_DUTY_BOOTS                                       0
+#define FLAG_110REDCARD                                             0
+#define FLAG_ITEM_NEW_MAUVILLE_LIGHT_CLAY                           0
+#define FLAG_ITEM_NEW_MAUVILLE_UPGRADE                              0
+#define FLAG_ITEM_NEW_MAUVILLE_TERRAIN_EXTENDER                     0
+#define FLAG_ITEM_NEW_MAUVILLE_LINKING_CORD                         0
+#define FLAG_ITEM_NEW_MAUVILLE_ICE_STONE                            0
+#define FLAG_ITEM_SKY_PILLAR_DAWN_STONE                             0
+#define FLAG_ITEM_METEOR_FALLS_DAWN_STONE                           0
+#define FLAG_EVIOLITE_DEWFORD                                       0
+#define FLAG_LAVARIDGE_ABILITY_CAPSULE                              0
+#define FLAG_LILYCOVE_ABILITY_CAPSULE                               0
+#define FLAG_AQUAHIDEOUT_ASSAULT_VEST                               0
+#define FLAG_AQUAHIDEOUT_LEFTOVERS                                  0
+#define FLAG_MOSSDEEP_ROCKY_HELMET                                  0
+#define FLAG_MOSSDEEP_LUMINOUS_MOSS                                 0
+#define FLAG_MOSSDEEP_CHOICE_SPECS                                  0
+#define FLAG_SKY_PILLAR_LIFE_ORB                                    0    //-- Life Orb
+#define FLAG_HIDE_POKEMON_LEAGUE_RIVAL                              0
+#define FLAG_VICTORY_ROAD_FLAMETHROWER                              0
+#define FLAG_ICE_ROOM_SNOWBALL                                      0
+#define FLAG_RECEIVED_LILYCOVE_EGG                                  0
+#define FLAG_MAXIEARCHIE_AFTERGAME                                  0
+#define FLAG_MAXIE_BEATEN                                           0
+#define FLAG_ARCHIE_BEATEN                                          0
+#define FLAG_ROUTE_WISE_GLASSES                                     0
+#define FLAG_HIDDEN_ABANDONED_SHIP_ROOM_SERVICE                     0
+#define FLAG_ROUTE_118_HEART_SCALE2                                 0
+#define FLAG_ROUTE_118_POWER_HERB                                   0
+#define FLAG_ROUTE_115_BLACK_BELT                                   0
+#define FLAG_METEOR_FALLS_DRAGON_FANG                               0
+#define FLAG_ROUTE_114_FAIRY_FEATHER                                0
+#define FLAG_SEAFLOORCAVERN_METAL_COAT                              0
+#define FLAG_FORTREE_SHARP_BEAK                                     0   //-- It fucking doesn't work for some reason?
+#define FLAG_HIDDEN_ITEM_PETALBURG_SILVER_POWDER                    0
+#define FLAG_HIDDEN_ITEM_MT_PYRE_5F_SPELL_TAG                       0
+#define FLAG_HIDDEN_ITEM_GRANITE_CAVE_B1F_TWISTED_SPOON             0
+#define FLAG_FORTREE_CITY_SHARP_BEAK                                0
+#define FLAG_TRICK_HOUSE_PUZZLE_5_BINDING_BAND                      0
+#define FLAG_TRICK_HOUSE_PUZZLE_5_RING_TARGET                       0
+#define FLAG_MAGMARIZER_HIDEOUT                                     0
+#define FLAG_ITEM_ELECRITIZER_HIDEOUT                               0
+#define FLAG_MAUVILLE_LOADED_DICE                                   0
+#define FLAG_RECEIVED_FANCLUB_RETURN                                0
+#define FLAG_RECEIVED_FANCLUB_FRUSTRATION                           0
+#define FLAG_HEART_SCALE_TALK_FIRST_TIME                            0
+#define FLAG_EEVEE_BALL                                             0
+#define FLAG_HIDE_TRICK_HOUSE_EEVEE_POKEBALL                        0
+#define FLAG_RECEIVED_EEVEE                                         0
+#define FLAG_113ADRENALINE_SHOT                                     0
+#define FLAG_NOB_BLACK_BELT                                         0
+#define FLAG_GAME_CORNER_SLUDGE                                     0
+#define FLAG_ISAAC_DESTINY_KNOT                                     0
+#define FLAG_HIDDEN_ITEM_ROUTE_114_STICKY_BARB                      0
+#define FLAG_HIDDEN_ITEM_ROUTE_116_BIG_ROOT                         0
+#define FLAG_HIDDEN_ITEM_DEWFORD_GYM_SASH                           0
+#define FLAG_ANTHONY_PROTECTIVE_PADS                                0
+#define FLAG_JENNIFER_METRONOME                                     0
+#define FLAG_KIYO_LAGGING_TAIL                                      0
+#define FLAG_HIDDEN_ITEM_ROUTE_111_GOGGLES                          0
+#define FLAG_SMASH_FIRST                                            0
+#define FLAG_WATERALL_FIRST_TIME                                    0
+#define FLAG_STRENGTH_FIRST_TIME                                    0
+#define FLAG_CUT_FIRST_TIME                                         0
+#define FLAG_MOSSDEEP_PROTECTOR                                     0
+#define FLAG_HIDDEN_ITEM_SEAFLOOR_CAVERN_HEART_SCALE                0
+#define FLAG_HIDDEN_ITEM_SEAFLOOR_CAVERN_COMET_SHARD                0
+#define FLAG_PC_GET                                                 0
+#define FLAG_METEOR_FALLS_COMET_SHARD                               0
 
 
 #endif // GUARD_CONSTANTS_FLAGS_H

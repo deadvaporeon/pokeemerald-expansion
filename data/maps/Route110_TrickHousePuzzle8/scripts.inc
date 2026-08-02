@@ -26,6 +26,11 @@ Route110_TrickHousePuzzle8_EventScript_Leroy::
 	trainerbattle_single TRAINER_LEROY, Route110_TrickHousePuzzle8_Text_LeroyIntro, Route110_TrickHousePuzzle8_Text_LeroyDefeat
 	msgbox Route110_TrickHousePuzzle8_Text_LeroyPostBattle, MSGBOX_AUTOCLOSE
 	end
+	
+Route110_TrickHousePuzzle8_EventScript_Marin::
+	trainerbattle_single TRAINER_MARIN, Route110_TrickHousePuzzle8_Text_MarinIntro, Route110_TrickHousePuzzle8_Text_MarinDefeat
+	msgbox Route110_TrickHousePuzzle8_Text_MarinPostBattle, MSGBOX_AUTOCLOSE
+	end
 
 Route110_TrickHousePuzzle8_Text_WroteSecretCodeLockOpened::
 	.string "{PLAYER} wrote down the secret code\n"
@@ -69,3 +74,13 @@ Route110_TrickHousePuzzle8_Text_LeroyPostBattle:
 	.string "Seeing someone like you should please\n"
 	.string "the TRICK MASTER.$"
 
+Route110_TrickHousePuzzle8_Text_MarinIntro:
+	.string "Let's see if you're really up to\n"
+	.string "snuff.$"
+
+Route110_TrickHousePuzzle8_Text_MarinDefeat:
+	.string "Ah, you're a step beyond us.$"
+
+Route110_TrickHousePuzzle8_Text_MarinPostBattle:
+	.string "You must be extraordinary if you\n"
+	.string "can make it this far.$"

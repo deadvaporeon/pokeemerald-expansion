@@ -267,6 +267,48 @@ RustboroCity_DevonCorp_2F_EventScript_WorkOnNext::
 	msgbox RustboroCity_DevonCorp_2F_Text_WhatToWorkOnNext, MSGBOX_DEFAULT
 	release
 	end
+	
+RustboroCity_DevonCorp_2F_EventScript_PCScientist::
+	lock
+	faceplayer
+	goto_if_set FLAG_PC_GET, RustboroCity_DevonCorp_2F_EventScript_PCScientistPCGet
+	goto_if_set FLAG_BADGE05_GET, RustboroCity_DevonCorp_2F_EventScript_PCScientistHasPC
+	msgbox RustboroCity_DevonCorp_2F_Text_PCScientistPCGotten, MSGBOX_DEFAULT
+	release
+	end
+	
+RustboroCity_DevonCorp_2F_EventScript_PCScientistHasPC::
+	msgbox RustboroCity_DevonCorp_2F_Text_PCScientistHasPC
+	giveitem ITEM_POKEMON_BOX_LINK
+	setflag FLAG_PC_GET
+	release
+	end
+
+RustboroCity_DevonCorp_2F_EventScript_PCScientistPCGet::
+	msgbox RustboroCity_DevonCorp_2F_Text_PCScientistNormal, MSGBOX_DEFAULT
+	release
+	end
+	
+RustboroCity_DevonCorp_2F_Text_PCScientistPCGotten:
+	.string "I'm developing a state-of-the-art\n"
+	.string "device that you can use to connect to.\p"
+	.string "Your POKéMON Storage System from\n"
+	.string "anywhere in HOENN!\p"
+	.string "But it's not finished yet. Come back\n"
+	.string "later...$"
+	
+RustboroCity_DevonCorp_2F_Text_PCScientistNormal:
+	.string "I'm now developing a new device for\n"
+	.string "trading POKéMON with trainers from.\p"
+	.string "around the world...\p"
+	.string "But I haven't had much luck yet.$"
+	
+RustboroCity_DevonCorp_2F_Text_PCScientistHasPC:
+	.string "It's ready! The POKéMON BOX LINK is\n"
+	.string "all finished.\p"
+	.string "I need a trainer to test it out,\n"
+	.string "and you seem like the perfect one!\p"
+	.string "Here you go.$"
 
 RustboroCity_DevonCorp_2F_Text_DeviceForTalkingToPokemon:
 	.string "We're developing a device for talking\n"

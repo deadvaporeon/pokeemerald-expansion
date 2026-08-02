@@ -2054,9 +2054,13 @@ Route115_Text_NobPostBattle:
 	.string "It looks like they'll get a lot better\n"
 	.string "than me. I'm excited about that.$"
 
+Route115_Text_NobItem:
+	.string "Here, take this belt. It'll help\n"
+	.string "your POKéMON in battle!$"
+	
 Route115_Text_NobRegister:
-	.string "You impress me! Give me a rematch\n"
-	.string "after I redo my training!$"
+	.string "Now you impress me! Give me a\n"
+	.string "rematch after I redo my training!$"
 
 Route115_Text_NobRematchIntro:
 	.string "After you beat me, we trained hard to\n"

@@ -822,3 +822,92 @@ Route110_TrickHouseEntrance_Text_DoorLockedWriteSecretCodeHere:
 	.string "The door is locked.\p"
 	.string "…On closer inspection, this is written\n"
 	.string "on it: “Write the secret code here.”$"
+
+TrickHouse_EventScript_EeveePokeball::
+	lockall
+	msgbox TrickHouse_Text_TrickMasterFinalNote, MSGBOX_DEFAULT
+	msgbox TrickHouse_Text_TakeBallContainingEevee, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, TrickHouse_EventScript_LeaveEevee
+	goto TrickHouse_EventScript_GiveEevee
+	end
+
+TrickHouse_EventScript_LeaveEevee::
+	msgbox TrickHouse_Text_LeftPokeBallWhereItWas, MSGBOX_DEFAULT
+	releaseall
+	end
+
+TrickHouse_EventScript_GiveEevee::
+	setvar VAR_TEMP_TRANSFERRED_SPECIES, SPECIES_EEVEE
+	givemon SPECIES_EEVEE, 5
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, TrickHouse_EventScript_SendEeveeParty
+	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, TrickHouse_EventScript_SendEeveePC
+	goto Common_EventScript_NoMoreRoomForPokemon
+	end
+
+TrickHouse_EventScript_SendEeveeParty::
+	call TrickHouse_EventScript_ReceivedEeveeFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, TrickHouse_EventScript_ReceivedEevee
+	call Common_EventScript_GetGiftMonPartySlot
+	call Common_EventScript_NameReceivedPartyMon
+	goto TrickHouse_EventScript_ReceivedEevee
+	end
+
+TrickHouse_EventScript_SendEeveePC::
+	call TrickHouse_EventScript_ReceivedEeveeFanfare
+	msgbox gText_NicknameThisPokemon, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, TrickHouse_EventScript_EeveeTransferredToPC
+	call Common_EventScript_NameReceivedBoxMon
+	goto TrickHouse_EventScript_EeveeTransferredToPC
+	end
+
+TrickHouse_EventScript_EeveeTransferredToPC::
+	call Common_EventScript_TransferredToPC
+	goto TrickHouse_EventScript_ReceivedEevee
+	end
+
+TrickHouse_EventScript_ReceivedEeveeFanfare::
+	bufferspeciesname STR_VAR_2, SPECIES_EEVEE
+	removeobject LOCALID_EEVEE_BALL
+	setflag FLAG_EEVEE_BALL
+	playfanfare MUS_OBTAIN_ITEM
+	message TrickHouse_Text_ObtainedEevee
+	waitmessage
+	waitfanfare
+	bufferspeciesname STR_VAR_1, SPECIES_EEVEE
+	return 
+
+TrickHouse_EventScript_ReceivedEevee::
+	setflag FLAG_HIDE_TRICK_HOUSE_EEVEE_POKEBALL
+	setflag FLAG_RECEIVED_EEVEE
+	releaseall
+	end
+	
+TrickHouse_Text_TakeBallContainingEevee:
+	.string "{PLAYER} checked the POKé BALL.\p"
+	.string "It contained the POKéMON\n"
+	.string "EEVEE.\p"
+	.string "Take the POKé BALL?$"
+
+TrickHouse_Text_ObtainedEevee:
+	.string "{PLAYER} obtained an EEVEE.$"
+
+@ Unused
+TrickHouse_Text_NoSpaceForAnotherMon:
+	.string "There is no space for another POKéMON.$"
+
+TrickHouse_Text_LeftPokeBallWhereItWas:
+	.string "{PLAYER} left the POKé BALL where\n"
+	.string "it was.$"
+	
+TrickHouse_Text_TrickMasterFinalNote:
+	.string "There's a note next to this POKé\n"
+	.string "BALL.\p"
+	.string "To {PLAYER}{KUN}...\p"
+	.string "I've left one last gift to you.\n"
+	.string "It's this POKé BALL right here.\p"
+	.string "it was given to me not long ago,\n"
+	.string "and I think it'll be happier\p"
+	.string "if it joins you on your journey.\p"
+	.string "Keep on puzzlin',.\n"
+	.string "TRICK MASTER$"

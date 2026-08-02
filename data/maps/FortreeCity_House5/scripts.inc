@@ -18,11 +18,29 @@ FortreeCity_House5_EventScript_Zigzagoon::
 	waitmoncry
 	release
 	end
+	
+FortreeCity_EventScript_BootsMan::
+	lock
+	faceplayer
+	goto_if_set FLAG_HEAVY_DUTY_BOOTS, FortreeCity_EventScript_AfterBoots
+	msgbox FortreeCity_House5_Text_TreeHousesAreGreat, MSGBOX_DEFAULT
+	giveitem ITEM_HEAVY_DUTY_BOOTS
+	setflag FLAG_HEAVY_DUTY_BOOTS
+	release
+	end
+	
+FortreeCity_EventScript_AfterBoots::
+	msgbox FortreeCity_House5_Text_AfterBoots, MSGBOX_DEFAULT
+	release
+	end
 
 FortreeCity_House5_Text_TreeHousesAreGreat:
-	.string "The tree houses of FORTREE are great!\p"
-	.string "I think it's the number one town for\n"
-	.string "living together with POKéMON.$"
+	.string "Yo, check these kickers!$"
+	
+FortreeCity_House5_Text_AfterBoots:
+	.string "Heavy-Duty Boots protect your POKéMON\n"
+	.string "from hazards. And they look totally\p"
+	.string "stylish while doing it!$"
 
 FortreeCity_House5_Text_AdaptedToNature:
 	.string "POKéMON and people have adapted to\n"

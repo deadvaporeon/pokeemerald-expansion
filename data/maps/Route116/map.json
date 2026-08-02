@@ -349,7 +349,7 @@
       "movement_range_x": 1,
       "movement_range_y": 1,
       "trainer_type": "TRAINER_TYPE_NONE",
-      "trainer_sight_or_berry_tree_id": "ITEM_POTION",
+      "trainer_sight_or_berry_tree_id": "ITEM_TM_VENOSHOCK",
       "script": "Common_EventScript_FindItem",
       "flag": "FLAG_ITEM_ROUTE_116_POTION"
     },
@@ -525,6 +525,14 @@
       "elevation": 3,
       "item": "ITEM_BLACK_GLASSES",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_116_BLACK_GLASSES"
+    },
+    {
+      "type": "hidden_item",
+      "x": 22,
+      "y": 2,
+      "elevation": 3,
+      "item": "ITEM_BIG_ROOT",
+      "flag": "FLAG_HIDDEN_ITEM_ROUTE_116_BIG_ROOT"
     }
   ]
 }

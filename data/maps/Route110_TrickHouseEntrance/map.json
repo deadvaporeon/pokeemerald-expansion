@@ -28,6 +28,20 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "Route110_TrickHouseEntrance_EventScript_TrickMaster",
       "flag": "FLAG_HIDE_TRICK_HOUSE_ENTRANCE_MAN"
+    },
+    {
+      "local_id": "LOCALID_EEVEE_BALL",
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 5,
+      "y": 3,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 1,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "TrickHouse_EventScript_EeveePokeball",
+      "flag": "FLAG_HIDE_TRICK_HOUSE_EEVEE_POKEBALL"
     }
   ],
   "warp_events": [

@@ -780,11 +780,12 @@ static void CreateCableCarSprites(void)
         [FEMALE] = OBJ_EVENT_GFX_RIVAL_MAY_NORMAL
     };
     u16 rval = Random();
-    u16 hikerGraphicsIds[4] = {
+    u16 hikerGraphicsIds[5] = {
         OBJ_EVENT_GFX_HIKER,
         OBJ_EVENT_GFX_CAMPER,
         OBJ_EVENT_GFX_PICNICKER,
-        OBJ_EVENT_GFX_ZIGZAGOON_1
+        OBJ_EVENT_GFX_ZIGZAGOON_1,
+		OBJ_EVENT_GFX_POOCHYENA
     };
     s16 hikerCoords[2][2] = {
         {   0,  80 }, // Going up
@@ -871,6 +872,7 @@ static void CreateCableCarSprites(void)
 #else
         spriteId = CreateObjectGraphicsSprite(hikerGraphicsIds[rval % (ARRAY_COUNT(hikerGraphicsIds) - 1)], hikerCallbacks[GOING_DOWN], hikerCoords[GOING_DOWN][0], hikerCoords[GOING_DOWN][1], 106);
 #endif
+		rval >>= 7;
         if (spriteId != MAX_SPRITES)
         {
             gSprites[spriteId].oam.priority = 2;
@@ -878,6 +880,7 @@ static void CreateCableCarSprites(void)
             gSprites[spriteId].y2 = -gSprites[spriteId].centerToCornerVecY;
 
             // Randomly choose which direction the NPC is going
+			rval >>= 2;
             if (!GOING_DOWN)
             {
                 if (rval % 2)
@@ -906,6 +909,7 @@ static void CreateCableCarSprites(void)
                     gSprites[spriteId].sSameDir = FALSE;
                 }
             }
+			rval >>= 1;
             gSprites[spriteId].sDelay = hikerMovementDelayTable[rval % ARRAY_COUNT(hikerMovementDelayTable)];
         }
     }

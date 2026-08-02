@@ -61,6 +61,7 @@ Route115_EventScript_Nob::
 	trainerbattle_single TRAINER_NOB_1, Route115_Text_NobIntro, Route115_Text_NobDefeat, Route115_EventScript_RegisterNob
 	specialvar VAR_RESULT, ShouldTryRematchBattle
 	goto_if_eq VAR_RESULT, TRUE, Route115_EventScript_RematchNob
+	goto_if_unset FLAG_NOB_BLACK_BELT, Route115_EventScript_NobBlackBelt
 	msgbox Route115_Text_NobPostBattle, MSGBOX_DEFAULT
 	release
 	end
@@ -68,8 +69,19 @@ Route115_EventScript_Nob::
 Route115_EventScript_RegisterNob::
 	special PlayerFaceTrainerAfterBattle
 	waitmovement 0
+	msgbox Route115_Text_NobItem, MSGBOX_DEFAULT
+	giveitem ITEM_PUNCHING_GLOVE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_NOB_BLACK_BELT
 	msgbox Route115_Text_NobRegister, MSGBOX_DEFAULT
 	register_matchcall TRAINER_NOB_1
+	release
+	end
+	
+Route115_EventScript_NobBlackBelt::
+	giveitem ITEM_PUNCHING_GLOVE
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	setflag FLAG_NOB_BLACK_BELT
 	release
 	end
 

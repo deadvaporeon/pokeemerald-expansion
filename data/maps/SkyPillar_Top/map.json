@@ -63,5 +63,14 @@
       "script": "SkyPillar_Top_EventScript_AwakenRayquaza"
     }
   ],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 14,
+      "y": 3,
+      "elevation": 4,
+      "item": "ITEM_LIFE_ORB",
+      "flag": "FLAG_SKY_PILLAR_LIFE_ORB"
+    }
+  ]
 }

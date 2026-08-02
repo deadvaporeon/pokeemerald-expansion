@@ -165,7 +165,16 @@ MossdeepCity_StevensHouse_Text_ExplainDive:
 	.string "When you want to come back up, use\n"
 	.string "DIVE again.\p"
 	.string "In some places, it won't be possible\n"
-	.string "for you to surface, though.$"
+	.string "for you to surface, though.\p"
+	.string "I also also have a favor to ask.$"
+	
+MossdeepCity_StevensHouse_Text_GiftBeldum:
+	.string "STEVEN: Inside of that ball is one\n"
+	.string "of my favorite POKéMON.\p"
+	.string "I'd like you to take care of it.$"
+	
+MossdeepCity_StevensHouse_Text_GiftBeldum2:
+	.string "That is, if you want.$"
 
 MossdeepCity_StevensHouse_Text_UnderwateCavernBetweenMossdeepSootopolis:
 	.string "STEVEN: Apparently, there's an\n"

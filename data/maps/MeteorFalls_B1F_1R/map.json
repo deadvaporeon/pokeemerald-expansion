@@ -60,5 +60,14 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 19,
+      "y": 18,
+      "elevation": 3,
+      "item": "ITEM_COMET_SHARD",
+      "flag": "FLAG_METEOR_FALLS_COMET_SHARD"
+    }
+  ]
 }

@@ -36,7 +36,9 @@ LilycoveCity_EventScript_BerryGentleman::
 	dotimebasedevents
 	goto_if_set FLAG_DAILY_LILYCOVE_RECEIVED_BERRY, LilycoveCity_EventScript_ReceivedBerry
 	msgbox LilycoveCity_Text_BerrySuitsYou, MSGBOX_DEFAULT
-	giverandomberry BERRY_ID_CHERI, BERRY_ID_SITRUS
+	random 10
+	addvar VAR_RESULT, FIRST_BERRY_INDEX
+	giveitem VAR_RESULT
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_ShowBagIsFull
 	setflag FLAG_DAILY_LILYCOVE_RECEIVED_BERRY
 	msgbox LilycoveCity_Text_BecauseYoureTrainer, MSGBOX_DEFAULT
@@ -754,3 +756,38 @@ LilycoveCity_Text_HoneymoonVowToSeeRarePokemon:
 	.string "POKéMON as soon as we arrived.\p"
 	.string "I mean, we are totally happy!$"
 
+LilycoveCity_EventScript_PowerBelt::
+	lock
+	faceplayer
+	message LilycoveCity_Text_PowerBeltSell
+	waitmessage
+	pokemart LilycoveCity_Pokemart_PowerBelt
+	msgbox LilycoveCity_Text_PowerBeltComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+	.align 2
+LilycoveCity_Pokemart_PowerBelt:
+	.2byte ITEM_POWER_ANKLET
+	.2byte ITEM_POWER_BAND
+	.2byte ITEM_POWER_BELT
+	.2byte ITEM_POWER_BRACER
+	.2byte ITEM_POWER_LENS
+	.2byte ITEM_POWER_WEIGHT
+	.2byte ITEM_NONE
+	release
+	end
+	
+LilycoveCity_Text_PowerBeltSell:
+	.string "RAHHHHHHHHHHH!\p"
+	.string "I've been training with these\n"
+	.string "power items for the past month and\p"
+	.string "I can already feel myself getting\n"
+	.string "stronger than ever!\p"
+	.string "I can sell them to you. I'm also\n"
+	.string "very rich.\p"
+	.string "So I can buy some of your stuff.$"
+
+LilycoveCity_Text_PowerBeltComeAgain:
+	.string "I'll be here whenever you need me,\n"
+	.string "friend.$"

@@ -438,3 +438,25 @@ DewfordTown_Hall_Text_LoveSludgeBombButTrendInToo:
 	.string "“{STR_VAR_1}”\l"
 	.string "are in, too.$"
 
+DewfordTown_EventScript_EvioliteMan::
+	lock
+	faceplayer
+	goto_if_set FLAG_EVIOLITE_DEWFORD, DewfordTown_EventScript_AfterEviolite
+	msgbox DewfordTown_Text_BeforeEviolite, MSGBOX_DEFAULT
+	giveitem ITEM_EVIOLITE
+	setflag FLAG_EVIOLITE_DEWFORD
+	release
+	end
+	
+DewfordTown_EventScript_AfterEviolite::
+	msgbox DewfordTown_Text_AfterEviolite, MSGBOX_DEFAULT
+	release
+	end
+
+DewfordTown_Text_AfterEviolite:
+	.string "The EVIOLITE will boost the defenses\n"
+	.string "of POKéMON that can still evolve.$"
+	
+DewfordTown_Text_BeforeEviolite:
+	.string "You know what's trendy right now?\n"
+	.string "This item.$"

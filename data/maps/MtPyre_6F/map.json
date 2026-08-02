@@ -72,5 +72,14 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 6,
+      "y": 8,
+      "elevation": 3,
+      "item": "ITEM_SPELL_TAG",
+      "flag": "FLAG_HIDDEN_ITEM_MT_PYRE_5F_SPELL_TAG"
+    }
+  ]
 }

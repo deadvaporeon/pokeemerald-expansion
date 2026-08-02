@@ -54,7 +54,18 @@ DewfordTown_EventScript_SailBackToPetalburg::
 	end
 
 DewfordTown_EventScript_Woman::
-	msgbox DewfordTown_Text_TinyIslandCommunity, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_UTILITY_UMBRELLA_DEWFORD, DewfordTown_EventScript_AfterUmbrella
+	msgbox DewfordTown_Text_TinyIslandCommunity, MSGBOX_DEFAULT
+	giveitem ITEM_UTILITY_UMBRELLA
+	setflag FLAG_UTILITY_UMBRELLA_DEWFORD
+	release
+	end
+	
+DewfordTown_EventScript_AfterUmbrella::
+	msgbox DewfordTown_Text_AfterUmbrella, MSGBOX_DEFAULT
+	release
 	end
 
 DewfordTown_EventScript_TownSign::
@@ -630,7 +641,12 @@ DewfordTown_EventScript_PhraseNotTrendyEnough::
 DewfordTown_Text_TinyIslandCommunity:
 	.string "DEWFORD is a tiny island community.\n"
 	.string "If something gets trendy here,\l"
-	.string "everyone picks up on it right away.$"
+	.string "everyone picks up on it right away.\n"
+	.string "Here, take this item!$"
+	
+	DewfordTown_Text_AfterUmbrella:
+	.string "It's the next up-and-coming trendy\n"
+	.string "item! You'll see.$"
 
 DewfordTown_Text_TownSign:
 	.string "DEWFORD TOWN\n"

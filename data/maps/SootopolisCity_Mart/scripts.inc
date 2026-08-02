@@ -21,7 +21,28 @@ SootopolisCity_Mart_Pokemart:
 	.2byte ITEM_MAX_REPEL
 	.2byte ITEM_X_ATTACK
 	.2byte ITEM_X_DEFENSE
+	.2byte ITEM_ABILITY_CAPSULE
 	.2byte ITEM_SHADOW_MAIL
+	pokemartlistend
+	
+SootopolisCity_Mart_EventScript_Clerk2::
+	lock
+	faceplayer
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart SootopolisCity_Mart_Pokemart2
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+	.align 2
+SootopolisCity_Mart_Pokemart2:
+	.2byte ITEM_TM_SCORCHING_SANDS
+	.2byte ITEM_TM_SOLAR_BLADE
+	.2byte ITEM_TM_SMART_STRIKE
+	.2byte ITEM_TM_DUAL_WINGBEAT
+	.2byte ITEM_TM_SCALE_SHOT
+	.2byte ITEM_TM_BODY_PRESS
 	pokemartlistend
 
 SootopolisCity_Mart_EventScript_FatMan::

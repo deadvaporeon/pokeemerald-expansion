@@ -66,5 +66,14 @@
     }
   ],
   "coord_events": [],
-  "bg_events": []
+  "bg_events": [
+    {
+      "type": "hidden_item",
+      "x": 24,
+      "y": 6,
+      "elevation": 3,
+      "item": "ITEM_BLACK_SLUDGE",
+      "flag": "FLAG_GAME_CORNER_SLUDGE"
+    }
+  ]
 }

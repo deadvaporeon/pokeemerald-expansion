@@ -257,6 +257,32 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "MossdeepCity_EventScript_BlackBelt",
       "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 57,
+      "y": 6,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_PROTECTOR",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_ITEM_MOSSDEEP_CITY_NET_BALL"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_ITEM_BALL",
+      "x": 66,
+      "y": 7,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_LOOK_AROUND",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "ITEM_TM64",
+      "script": "Common_EventScript_FindItem",
+      "flag": "FLAG_TMHeavySlam"
     }
   ],
   "warp_events": [
@@ -487,6 +513,22 @@
       "elevation": 7,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "MossdeepCity_EventScript_WhiteRock"
+    },
+    {
+      "type": "hidden_item",
+      "x": 59,
+      "y": 15,
+      "elevation": 3,
+      "item": "ITEM_ROCKY_HELMET",
+      "flag": "FLAG_MOSSDEEP_ROCKY_HELMET"
+    },
+    {
+      "type": "hidden_item",
+      "x": 21,
+      "y": 5,
+      "elevation": 3,
+      "item": "ITEM_LUMINOUS_MOSS",
+      "flag": "FLAG_MOSSDEEP_LUMINOUS_MOSS"
     }
   ]
 }

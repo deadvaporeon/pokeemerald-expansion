@@ -25,6 +25,24 @@ VerdanturfTown_Mart_Pokemart:
 	.2byte ITEM_X_SP_ATK
 	.2byte ITEM_FLUFFY_TAIL
 	pokemartlistend
+	
+VerdanturfTown_Mart_EventScript_Clerk2::
+	lock
+	faceplayer
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart VerdanturfTown_Mart_Pokemart2
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+	.align 2
+VerdanturfTown_Mart_Pokemart2:
+	.2byte ITEM_TM_ELECTRIC_TERRAIN
+	.2byte ITEM_TM_GRASSY_TERRAIN
+	.2byte ITEM_TM_PSYCHIC_TERRAIN
+	.2byte ITEM_TM_MISTY_TERRAIN
+	pokemartlistend
 
 VerdanturfTown_Mart_EventScript_Boy::
 	msgbox VerdanturfTown_Mart_Text_XSpecialIsCrucial, MSGBOX_NPC

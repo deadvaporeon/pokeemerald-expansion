@@ -451,7 +451,7 @@
       "x": 22,
       "y": 5,
       "elevation": 3,
-      "item": "ITEM_TM_DOUBLE_TEAM",
+      "item": "ITEM_TM_TRICK_ROOM",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_113_TM_DOUBLE_TEAM"
     },
     {
@@ -461,6 +461,14 @@
       "elevation": 3,
       "item": "ITEM_NUGGET",
       "flag": "FLAG_HIDDEN_ITEM_ROUTE_113_NUGGET"
+    },
+    {
+      "type": "hidden_item",
+      "x": 79,
+      "y": 3,
+      "elevation": 3,
+      "item": "ITEM_ADRENALINE_ORB",
+      "flag": "FLAG_113ADRENALINE_SHOT"
     }
   ]
 }

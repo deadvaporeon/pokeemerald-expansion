@@ -84,6 +84,8 @@ MossdeepCity_Gym_EventScript_TateAndLizaDefeated::
 	setvar VAR_MOSSDEEP_SPACE_CENTER_STATE, 1
 	call MossdeepCity_Gym_EventScript_GiveCalmMind
 	closemessage
+	call MossdeepCity_Gym_EventScript_GiveChoiceSpecs
+	closemessage
 	delay 30
 	playfanfare MUS_REGISTER_MATCH_CALL
 	msgbox MossdeepCity_Gym_Text_RegisteredTateAndLiza, MSGBOX_DEFAULT
@@ -107,6 +109,13 @@ MossdeepCity_Gym_EventScript_GiveCalmMind::
 	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
 	msgbox MossdeepCity_Gym_Text_ExplainCalmMind, MSGBOX_DEFAULT
 	setflag FLAG_RECEIVED_TM_CALM_MIND
+	return
+	
+MossdeepCity_Gym_EventScript_GiveChoiceSpecs::
+	giveitem ITEM_CHOICE_SPECS
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_BagIsFull
+	msgbox MossdeepCity_Gym_Text_ExplainChoiceSpecs, MSGBOX_DEFAULT
+	setflag FLAG_MOSSDEEP_CHOICE_SPECS
 	return
 
 MossdeepCity_Gym_EventScript_TateAndLizaRematch::
@@ -587,7 +596,15 @@ MossdeepCity_Gym_Text_ExplainCalmMind:
 	.string "TATE: It raises SP. ATK and…\n"
 	.string "LIZA: It raises SP. DEF!\p"
 	.string "TATE: It's a move that's perfect…\n"
-	.string "LIZA: For PSYCHIC POKéMON!\p"
+	.string "LIZA: For PSYCHIC POKéMON!$"
+	
+MossdeepCity_Gym_Text_GiveChoiceSpecs:
+	.string "TATE: Take this, too!$"
+	
+MossdeepCity_Gym_Text_ExplainChoiceSpecs:
+	.string "LIZA: It boosts special attacks.\p"
+	.string "TATE: Also perfect for PSYCHIC\n"
+	.string "POKéMON!\p"
 	.string "… … … … … …$"
 
 MossdeepCity_Gym_Text_RegisteredTateAndLiza:

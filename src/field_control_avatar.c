@@ -252,7 +252,6 @@ int ProcessPlayerFieldInput(struct FieldInput *input)
     {
         ResetSpinTimer();
         TrySpecialOverworldEvo(); // Special vars set in CanTriggerSpinEvolution.
-        return TRUE;
     }
 	
 	if (input->pressedRButton && TestPlayerAvatarFlags(PLAYER_AVATAR_FLAG_MACH_BIKE | PLAYER_AVATAR_FLAG_ACRO_BIKE))
@@ -770,6 +769,7 @@ static bool8 TryStartStepCountScript(u16 metatileBehavior)
     }
 
     IncrementRematchStepCounter();
+    IncrementDaycareSteps();
     UpdateFriendshipStepCounter();
     UpdateFarawayIslandStepCounter();
     UpdateFollowerStepCounter();
